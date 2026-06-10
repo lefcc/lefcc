@@ -1,37 +1,24 @@
-# Hello, I'm Leticia 
-## Full-Stack Java Developer & Problem Solver
+# Hello, I'm Leticia
 
-### 🌟 Building Scalable Applications
+### Data, Python & Automation Developer | Systems Analyst
 
-Welcome to my code workshop! My journey in software development has just started.
-I focus on creating end-to-end solutions, from powerful backend services to intuitive user interfaces.
+🌟 **Translating B2B Operational Chaos into Structured Data & Automated Workflows**
 
----
+Welcome to my repository. After years of managing critical operations, troubleshooting international B2B systems, and mitigating compliance risks, I transitioned definitively into Systems Engineering. I don't focus on drawing interfaces; my work is in the invisible gears: relational data modeling, system integrations, and logic-driven automation.
 
-### 🚀 My Generation Journey & Focus
+### 🚀 Technical Stack & Current Focus
 
-My expertise is rooted in the Full-Stack Java development stack.
+My expertise is rooted in data structuring, backend logic, and business process automation.
 
-- **Backend Mastery:** Deep diving into the Java ecosystem, specializing in building secure and efficient RESTful APIs.
-- **Current Focus:** Leveraging **Spring Boot** for rapid application development and integrating modern databases.
-- **Key Interest:** Clean Code principles, microservices architecture, and continuous integration practices.
+* **Data & Logic Mastery:** Deep diving into **Python** (scripting, web scraping, automation) and **SQL** (relational database modeling, complex queries).
+* **Automation & AI Integration:** Building and orchestrating intelligent workflows using APIs, webhooks, and automation logic (n8n/Make). Exploring LLM integrations for practical business solutions.
+* **Systems Foundation:** Currently studying Systems Analysis and Development at UNICAMP. Solid foundation in algorithms, architectural patterns (including previous full-stack MVC projects with Java/Spring Boot), and Git version control.
+* **Core Objective:** Eliminating manual operational friction through code, ensuring data integrity, and building scalable pipelines.
 
----
-
-
-### 📊 Dedication, Activity and Statistic
-[![LeticiaC's GitHub stats](https://github-readme-stats.vercel.app/api?username=lefcc&show_icons=true&theme=dracula&count_private=true&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lefcc&layout=compact&theme=dracula&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
-
----
-
+### 📊 Dedication, Activity and Statistics
 
 ### 🤝 Let's Connect
+
 [My LinkedIn](https://www.linkedin.com/in/leticiafccampos/)
 
-
----
-
-
-
-Built with dedication, love ❤️ and coffee ☕
+*Built with logic, structural design, and coffee ☕*
